@@ -1,0 +1,33 @@
+site_name: Tutorial - Cadastro de Manifestação de Interesse no Portal CirculaGov.br
+
+theme:
+  name: readthedocs
+
+markdown_extensions:
+  - md_in_html
+  - admonition
+
+nav:
+  - Início: index.md
+  - 1. Apresentação - Como usar este Caderno Técnico: apresentacao.md
+  - 2. Objetivo aplicação e referências normativas: objetivo.md
+  - 3. Conceitos utilizados na análise da planilha: conceitos.md
+  - 4. Estrutura modular obrigatória da Planilha de Custos e Formação de Preços: estrutura.md
+  - 5. Como conferir os custos e identificar inconsistências: conferir-custos.md
+  - 6. Como classificar as rubricas e definir seu tratamento: classificar-rubricas.md
+  - 7. Como calcular e acompanhar custos amortizáveis: calcular-custos.md
+  - 8. Como analisar férias do titular e reposição do posto: analisar-ferias.md
+  - 9. Como tratar as salvaguardas trabalhistas na planilha: tratar-salvaguardas.md
+  - 10. Como analisar o aviso prévio trabalhado e indenizado: analisar-aviso-previo.md
+  - 11. Como organizar os custos de serviços integrados: organizar-custos.md
+  - 12. Roteiros de análise da proposta repactuação e prorrogação: roteiros-de-analise.md
+  - 13. Instrumentos de conferência e registro: instrumentos-de-conferencia.md
+  - 14. Checklist de analise da exequibilidade e da modelagem econômica da planilha:
+  - Versão Completa do material: caderno-completo.md
+
+extra_css:
+  - css/extra.css
+
+extra_javascript:
+  - js/customs.js
+  - js/font-size.js
